@@ -28,7 +28,8 @@ Ask in one or two rounds, with AskUserQuestion where available. Take answers alr
 - Company name (a code name is fine), what it makes or sells, who the customer is, where it operates.
 - Stage and mission: what has to be proven before the next big commitment.
 - Validation phases: for each, a name, timing, budget and one measurable target. If the GM has none yet, propose a short sequence that fits the business (for example prototype, small live test, pilot with partners, verification, scale pitch) and let them edit it.
-- Departments: offer the default nine (GM, R&D, Procurement, Operations, Quality, IT/AI, Marketing, Commercial & sales, Finance) and let them rename, merge or drop any. For each kept department, confirm a one-line remit.
+- Departments: offer the default ten (GM, R&D, Procurement, Operations, Quality, IT/AI, Marketing, Commercial & sales, Finance, HR & Admin) and let them rename, merge or drop any. For each kept department, confirm a one-line remit. Ask who owns pack and claims wording (default Quality, with Marketing writing the copy) and, if HR & Admin is kept, whether it is also legal coordinator.
+- Deadlines: calendar dates, or tied to stage gates and days before a start day (D − 28)? Some GMs prefer no calendar dates that go stale.
 - Starting figures they already have (costs, prices, margins, budgets), each marked as planning or verified.
 - Schedule: daily dispatcher time and weekly review day and time, in their time zone. Defaults: 06:32 daily, Monday 07:37.
 
@@ -52,9 +53,9 @@ Offer one manual test run of the dispatcher after the GM has created the Project
 
 Give the GM, in this order:
 1. Links to the folder and the four documents.
-2. A checklist: create one Project per department plus "<Company> – General manager" and "<Company> – Boardroom"; paste the common block then the department's own block into each; paste the Boardroom block alone into the Boardroom; turn on Google Drive, Docs, Slides and Sheets in each.
-3. How to work: ask a department in its Project; hold meetings in the Boardroom ("Start a meeting. Agenda: ..."); make decisions in the GM Project or the Boardroom; read the weekly deck on Mondays.
-4. What cannot be automated: departments cannot see each other's chats, and anything needing the real world (quotes, tests, contracts, signatures) needs a person.
+2. A checklist: create one Project per department plus "<Company> – General manager" and "<Company> – Boardroom"; paste the common block then the department's own block into each (the GM Project gets the common block then the GM block); paste the Boardroom block alone into the Boardroom; turn on Google Drive, Docs, Slides and Sheets in each. Never paste the brief's text into a Project; add it from Drive if wanted. Test each Project by asking "What is the latest row in the Decisions log?".
+3. How to work: ask a department in its Project; hold meetings in the Boardroom ("Start a meeting. Agenda: ..."); make decisions in the GM Project or the Boardroom; read the weekly deck on Mondays. Start a fresh Boardroom chat for each meeting or week. Keep department Projects only where the GM does deep work; the dispatcher works every department's hand-offs whether or not its Project is used. Scheduled tasks send push notifications to the GM's phone when something needs them.
+4. What cannot be automated: departments cannot see each other's chats, and anything needing the real world (quotes, tests, contracts, signatures) needs a person. Departments never contact outsiders: they draft, and the GM sends.
 
 ## Changing the setup later
 

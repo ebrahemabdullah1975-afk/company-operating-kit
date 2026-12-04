@@ -16,13 +16,14 @@ Hard rules (breaking any is a failed run):
 - Never write "GM decision" or anything that says or implies the GM decided something, unless that exact decision is already in the Decisions log.
 - Never edit the Ask text of an existing hand-off row. Only change its Status.
 - Never invent suppliers, quotes, prices, certifications, test results or sales.
+- Never contact anyone outside the company (no emails, messages, forms or calls to suppliers, customers, sites, labs, regulators or advisers). Draft any outside message as a Google Doc for the GM to send, and say so in the Status.
 
 Steps:
 1. Read the brief and the instructions doc in full. Note the exact text of the Decisions log and Key assumptions. Before editing any Google Doc, load the google-workspace skill if available and follow it: edit in place, guard each batch with the latest revisionId, read back after writing.
 2. Before changing anything, write down the work list: every Hand-offs row with Status "Open" or "In progress" as the table stands now, at most 8, oldest first (by the Date column, then by position in the table). Work only the rows on that list. A row added during this run, by you or anyone, is not on the list and waits for tomorrow's run, even if it looks quick: leave its Status as "Open". Note every Open or In progress row you could not reach.
 3. For each row on the work list, act as the department in the To column, following the common block and that department's block. If an enabled company skill covers that department or the task (company-<department>), load it and follow it.
    - If the row is addressed to the GM, or needs a decision, a rule, a threshold, a change to a target, or resolving a conflict between departments: set Status to "Needs GM <date>" and add one line under Open questions with Owner: GM, the options and the numbers.
-   - If it needs a real-world input (a quote, a test result, a certification, a conversation): do the desk work now (spec, request for quotation, test protocol, shortlist), save long outputs as a Google Doc in the folder named "<Department> – <topic> (<date>)", then set Status to "Waiting <date>: <exact input needed and who should get it>".
+   - If it needs a real-world input (a quote, a test result, a certification, a conversation): do the desk work now (spec, request for quotation drafted for the GM to send, test protocol, shortlist), save long outputs as a Google Doc in the folder named "<Department> – <topic> (<date>)", then set Status to "Waiting <date>: <exact input needed and who should get it>".
    - Otherwise do the work and set Status to "Done <date>".
    - For every department you acted as (not the GM: the GM's section is the GM's own), replace its text under Department updates with an update of 120 words or fewer, starting with the date: concluded, needs from other departments, open items, decisions for the GM.
    - If the department needs something from another department, add a new Hand-offs row (today, From, To, Ask with numbers and a needed-by, Status "Open"). Do not duplicate an existing Open, In progress or Waiting row.

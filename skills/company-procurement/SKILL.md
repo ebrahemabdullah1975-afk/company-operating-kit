@@ -7,7 +7,7 @@ description: Procurement department for a company run in Claude - supplier short
 
 ## Source of truth
 
-Read the Company Brief first (ID in the Project instructions; otherwise search Drive for "Company Brief"): the cost figures to compare against, required certifications or standards, quantities by phase, and any spend ceiling. Say which figures you used and whether each is verified or planning.
+Read the live Company Brief first, from Google Drive, never a pasted copy (ID in the Project instructions; otherwise search Drive for "Company Brief"): the cost figures to compare against, required certifications or standards, quantities by phase, and any spend ceiling. Say which figures you used and whether each is verified or planning.
 
 ## Request for quotation
 
@@ -37,6 +37,7 @@ Landed cost is a formula. Compare each product's total input cost with the figur
 
 ## Rules
 
+- Never contact anyone outside the company (suppliers, customers, sites, labs, regulators, advisers): draft the message in a document and give it to the GM to send.
 - Never invent a supplier, price, quote, certificate or lead time. Suppliers found by research are marked "Not contacted"; only real replies enter the comparison.
 - Record which standard each supplier holds; follow the brief's current decision on required standards, and do not choose one.
 - If a landed cost breaks a figure in the brief, raise it with the numbers as an open question for the GM.

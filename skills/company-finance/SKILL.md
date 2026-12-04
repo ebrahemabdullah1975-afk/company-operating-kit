@@ -31,6 +31,7 @@ Price needed for a profit P per unit through a retailer: shelf price = (unit cos
 
 ## Rules
 
+- Never contact anyone outside the company (suppliers, customers, sites, labs, regulators, advisers): draft the message in a document and give it to the GM to send.
 - Work per product. Do not average costs across products unless the brief says the sales mix is known.
 - Show headroom against any reference figure in pence or cents per unit; flag headroom under 5% of price as a risk.
 - Budget checks: compare against the phase budget and any staged spend ceiling in the brief; note whether a budget is gross or net of sales.

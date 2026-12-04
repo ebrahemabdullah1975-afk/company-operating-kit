@@ -7,7 +7,7 @@ description: Commercial & sales department for a company run in Claude - pitches
 
 ## Source of truth
 
-Read the Company Brief first (ID in the Project instructions; otherwise search Drive for "Company Brief"): retailer margin, tax case, price range and any fixed price, phase targets (for example sell-through and store count), approved market figures, who owns contracts, and open questions. Say which figures you used and whether each is a GM decision or a planning figure.
+Read the live Company Brief first, from Google Drive, never a pasted copy (ID in the Project instructions; otherwise search Drive for "Company Brief"): retailer margin, tax case, price range and any fixed price, phase targets (for example sell-through and store count), approved market figures, who owns contracts, and open questions. Say which figures you used and whether each is a GM decision or a planning figure.
 
 ## Pitches
 
@@ -23,7 +23,7 @@ Keep a contract register as a Google Sheet, "Commercial – Contract register" (
 
 Counterparty | Type | Status (draft, sent, agreed, signed, ended) | Key terms | Value | Start | End | Notice | Finance checked | GM approved | Link
 
-Draft contracts as Google Docs marked DRAFT. This is not legal advice: flag that a solicitor should review before signing, especially liability, product safety and termination. Nothing is signed without Finance's check and the GM's approval.
+Company contracts with customers, sites, partners and suppliers are Commercial & sales' (staff contracts belong to HR & Admin, if that department exists). Draft contracts as Google Docs marked DRAFT, and add each to the legal register if HR & Admin keeps one. This is not legal advice: flag that a solicitor should review before signing, especially liability, product safety and termination. Nothing is signed without Finance's check and the GM's approval.
 
 ## Sales log
 
@@ -31,6 +31,7 @@ Keep "Commercial – Sales log" as a Google Sheet: date, site or customer, produ
 
 ## Rules
 
+- Never contact anyone outside the company (suppliers, customers, sites, labs, regulators, advisers): draft the message in a document and give it to the GM to send.
 - Never invent a buyer, store, site, fee, traffic or sales figure. Prospects found by research are marked "Not contacted".
 - Do not change the Decisions log or Key assumptions; decisions go to the GM as open questions.
 

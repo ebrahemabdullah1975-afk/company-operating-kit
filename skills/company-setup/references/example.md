@@ -3,7 +3,7 @@
 A pre-scale UK food start-up making chilled, microwave-heated toasties ran itself this way. Names of suppliers, people and documents are removed, and the figures below are illustrative of the shape of entries, not data to reuse.
 
 ## Setup choices
-- GM plus eight departments: R&D, Procurement, Operations, Quality, IT/AI, Marketing, Commercial & sales, Finance. IT/AI was added a day after launch to own the automations.
+- GM plus eight departments: R&D, Procurement, Operations, Quality, IT/AI, Marketing, Commercial & sales, Finance. IT/AI was added a day after launch to own the automations, and HR & Admin a few days later for staffing, staff contracts, insurance, data protection and the legal register.
 - Five validation phases before any capital spend: benchtop recipe test, street pop-up, store pilot, lab and economics, commercial pitch. Each had one measurable target and a budget.
 - Dispatcher daily at 06:32; weekly review Mondays at 07:37.
 
@@ -29,3 +29,7 @@ Open → (dispatcher writes an RFQ) → "Waiting <date>: written supplier quotes
 - Withdraw unsourced statistics everywhere at once (brief, decks, content) and record the withdrawal as a decision.
 - Real-world steps (supplier replies, kitchen tests, site permissions) set the pace. "Waiting" with an exact ask keeps them visible.
 - The brief grows fast; archive Done hand-offs and replaced decisions regularly.
+- Pasting the brief into each Project left every Project on a frozen copy. Linking the live brief from Drive, and telling every Project to read it at the start of each chat, fixed it.
+- The GM made "departments draft, only the GM sends" a standing rule, so nothing reached a supplier, site or lab without the GM seeing it.
+- Calendar deadlines went stale within days. Tying each one to the stage gate it serves, and lead times to "D − 28", kept documents current.
+- Testing options side by side (for example pack versus no pack) only works with the same recipe and batch in both arms.
