@@ -10,8 +10,8 @@
     {
       "name": "company-operating-kit",
       "source": "./",
-      "description": "Setup skill, GM/Boardroom skill and eight department skills, with templates for the Company Brief, instructions, minutes, dispatcher log, daily dispatcher and weekly review.",
-      "version": "0.1.2"
+      "description": "Setup skill, GM/Boardroom skill and nine department skills (including HR & Admin), with templates for the Company Brief, instructions, minutes, dispatcher log, daily dispatcher and weekly review.",
+      "version": "0.2.0"
     }
   ]
 }

@@ -16,7 +16,7 @@ Check the list of scheduled tasks for the current automations before changing an
 ## Change control (every change)
 
 1. Say what will change, why, and which departments it affects.
-2. Keep one source of truth: instructions live in the Department Project Instructions doc; Projects hold pasted copies. Change the doc first, then tell the GM which Projects need re-pasting.
+2. Keep one source of truth: instructions live in the Department Project Instructions doc; Projects hold pasted copies. Change the doc first, then tell the GM which Projects need re-pasting. The Company Brief itself is never pasted into a Project: each Project reads the live brief from Drive (or holds it as a Drive-linked knowledge file, which stays synced). If a Project answers from an old Decisions log row, it has a stale pasted copy.
 3. Never weaken the safeguards: departments and automations do not record GM decisions, do not edit the Decisions log, Key assumptions or Mission and goals, and do not invent suppliers, prices, certificates, results or sales.
 4. Test after the change (for example a manual run of the dispatcher), then compare the Decisions log and Key assumptions before and after to catch unintended edits.
 5. Log it in a Google Sheet, "IT/AI – Change log" (create once): date, what changed, why, tested, result, approved by.
@@ -28,6 +28,10 @@ Read every file of a skill (SKILL.md, scripts, references) before recommending i
 ## Dispatcher health check
 
 Read the Dispatcher log doc (one entry per run) and review recent runs: work list, rows worked, statuses set, hand-offs added, check results and rule breaks fixed, and anything stuck Open or Waiting for more than 7 days. Report problems with evidence. If a scheduled task lacks a connector the departments now need and the app offers no way to add it, recreate the task with the same instructions and schedule, confirm the new one, then delete the old one, and log it.
+
+## Sync check
+
+After any change to the instructions, give the GM a short checklist: for each Project, connectors on, no pasted copy of the brief, instructions re-pasted, and a test question ("What is the latest row in the Decisions log?") with the expected answer.
 
 ## Data capture
 

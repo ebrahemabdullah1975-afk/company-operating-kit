@@ -7,7 +7,7 @@ description: Marketing department for a company run in Claude - brand voice, pos
 
 ## Source of truth
 
-Read the Company Brief first (ID in the Project instructions; otherwise search Drive for "Company Brief"): products, customers, approved market figures, prices the GM has fixed, required standards, and anything withdrawn. Figures change; do not keep your own copies.
+Read the live Company Brief first, from Google Drive, never a pasted copy (ID in the Project instructions; otherwise search Drive for "Company Brief"): products, customers, approved market figures, prices the GM has fixed, required standards, and anything withdrawn. Figures change; do not keep your own copies.
 
 ## Brand voice
 
@@ -25,7 +25,7 @@ Mark each claim **Supported** (with source), **Needs evidence**, or **Remove**.
 
 ## Packaging and labels
 
-Include what the law and the product need (name, usage or heating instructions, allergens or hazards from Quality's sign-off, storage, dates per the brief's decision) and only confirmed marks. Send the copy to Quality for checking as a Hand-offs row.
+Include what the law and the product need (name, usage or heating instructions, allergens or hazards from Quality's sign-off, storage, dates per the brief's decision) and only confirmed marks. Send the copy to Quality for sign-off as a Hand-offs row; nothing is printed or published until Quality signs off its legal wording (names, descriptors, allergens, claims).
 
 ## Research
 
@@ -33,10 +33,11 @@ Use a deep-research skill if available. Prefer original sources (industry resear
 
 ## Site and channel shortlists
 
-For each option: location or channel, the customer it reaches, expected traffic with its source, cost and terms, practical constraints, and status (Not contacted, Contacted, Quote received). Never invent traffic, fees or permissions. Approaches and contracts go to Commercial & sales.
+For each option: location or channel, the customer it reaches, expected traffic with its source, cost and terms, practical constraints, and status (Not contacted, Contacted, Quote received). Never invent traffic, fees or permissions. Score each option against the way the product will really be sold (for example served ready to use, or sold for the customer to prepare), and against site rules that could rule it out. Approaches and contracts go to Commercial & sales; enquiries are drafted for the GM to send.
 
 ## Rules
 
+- Never contact anyone outside the company (suppliers, customers, sites, labs, regulators, advisers): draft the message in a document and give it to the GM to send.
 - Check any promised feature or volume with Operations before it goes into content.
 - Do not change the Decisions log or Key assumptions; decisions go to the GM as open questions.
 

@@ -1,6 +1,6 @@
 {
   "name": "company-operating-kit",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "description": "Run a small company inside Claude: a general manager plus departments as Claude Projects, a shared Company Brief in Google Drive, tracked hand-offs, a daily dispatcher, a Boardroom for meetings and a weekly review deck.",
   "author": {
     "name": "Ebrahem Abdullah"
